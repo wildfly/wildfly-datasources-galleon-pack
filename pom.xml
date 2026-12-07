@@ -63,6 +63,7 @@
         <wildfly.repo.scm.connection>git@github.com:wildfly/wildfly-datasources-galleon-pack.git</wildfly.repo.scm.connection>
         <wildfly.repo.scm.url>https://github.com/wildfly/wildfly-datasources-galleon-pack</wildfly.repo.scm.url>
         <!-- maven-release-plugin configuration -->
+        <preparationGoals>clean install</preparationGoals>
         <autoVersionSubmodules>true</autoVersionSubmodules>
         <releaseProfiles>central-release</releaseProfiles>
         <signTag>true</signTag>
