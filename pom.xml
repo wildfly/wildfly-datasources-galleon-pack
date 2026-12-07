@@ -20,7 +20,7 @@
     <parent>
         <groupId>org.jboss</groupId>
         <artifactId>jboss-parent</artifactId>
-        <version>51</version>
+        <version>52</version>
     </parent>
     <groupId>org.wildfly</groupId>
     <artifactId>wildfly-datasources-galleon-pack-parent</artifactId>
@@ -235,10 +235,14 @@
               <configuration>
                 <rules>
                   <requireJavaVersion>
-                    <version>11</version>
+                    <version>17</version>
                   </requireJavaVersion>
                 </rules>
               </configuration>
+            </execution>
+            <execution>
+              <id>enforce-java-version</id>
+              <phase>none</phase>
             </execution>
           </executions>
         </plugin>
